@@ -1,0 +1,189 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #060915;
+  color: #ffffff;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Thin custom scrollbar */
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: #060915;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(124, 58, 237, 0.35);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(124, 58, 237, 0.65);
+}
+
+/* About section responsive */
+@media (max-width: 768px) {
+  .about-grid {
+    grid-template-columns: 1fr !important;
+    gap: 52px !important;
+  }
+  .bento-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* Experience metrics + timeline responsive */
+@media (max-width: 640px) {
+  .exp-metrics-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+}
+
+/* Experience timeline responsive */
+@media (max-width: 768px) {
+  .exp-row {
+    grid-template-columns: 44px 1fr !important;
+    grid-template-areas: 'dot card' !important;
+  }
+  .exp-empty-slot {
+    display: none !important;
+  }
+  .exp-dot-col {
+    justify-content: flex-start !important;
+    padding-left: 12px !important;
+  }
+  .exp-connector {
+    display: none !important;
+  }
+  .exp-line {
+    left: 21px !important; /* centers 2px line in the 44px dot column */
+  }
+}
+
+/* Projects section responsive */
+@media (max-width: 768px) {
+  .proj-card {
+    grid-template-columns: 1fr !important;
+    border-radius: 16px !important;
+  }
+  .proj-screenshot {
+    order: -1;
+    border-left: none !important;
+    border-right: none !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    min-height: 260px;
+  }
+  .proj-content {
+    padding: 28px 24px !important;
+  }
+  .proj-compact {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* Certifications section responsive */
+@media (max-width: 640px) {
+  .cert-summary {
+    grid-template-columns: 1fr !important;
+  }
+  .cert-num {
+    padding: 28px 24px !important;
+    border-right: none !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.07) !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    gap: 16px !important;
+    text-align: left !important;
+  }
+  .cert-desc {
+    padding: 24px !important;
+  }
+}
+
+/* Contact section responsive */
+@media (max-width: 768px) {
+  .contact-grid {
+    grid-template-columns: 1fr !important;
+    gap: 48px !important;
+  }
+}
+
+.contact-btn-primary:hover {
+  box-shadow: 0 0 46px rgba(124, 58, 237, 0.48) !important;
+}
+
+.contact-btn-linkedin:hover {
+  background: rgba(96, 165, 250, 0.14) !important;
+  border-color: rgba(96, 165, 250, 0.36) !important;
+}
+
+.contact-btn-resume:hover {
+  background: rgba(255, 255, 255, 0.09) !important;
+  border-color: rgba(255, 255, 255, 0.18) !important;
+  color: #ffffff !important;
+}
+
+@media (max-width: 480px) {
+  .contact-footer {
+    justify-content: center !important;
+    text-align: center !important;
+  }
+}
+
+/* Toolkit section responsive */
+@media (max-width: 1024px) {
+  .toolkit-grid {
+    grid-template-columns: 1fr !important;
+    gap: 16px !important;
+  }
+  .toolkit-tool-grid {
+    grid-template-columns: repeat(4, 1fr) !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .toolkit-tool-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+  .toolkit-summary {
+    flex-direction: column !important;
+    gap: 24px !important;
+  }
+  .summary-divider {
+    display: none !important;
+  }
+  .summary-pillars {
+    flex-direction: row !important;
+    flex-wrap: wrap !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .toolkit-tool-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* Hero button hover states */
+.hero-btn-primary:hover {
+  box-shadow: 0 0 40px rgba(124, 58, 237, 0.45) !important;
+}
+
+.hero-btn-ghost:hover {
+  border-color: rgba(201, 168, 76, 0.42) !important;
+  color: #C9A84C !important;
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Aman Fadi Portfolio",
+  "short_name": "Aman Fadi",
+  "description": "HR Executive & Technology Professional based in Dubai, UAE",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#060915",
+  "theme_color": "#7C3AED",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
